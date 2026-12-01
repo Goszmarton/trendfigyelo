@@ -1,11 +1,11 @@
 {
-  "szamitva_utc": "2026-12-01T09:28:26+00:00",
+  "szamitva_utc": "2026-12-01T20:00:38+00:00",
   "meredekseg_egyseg": "relatív pont / nap",
   "elmozdulas_kuszob": 7.0,
   "megjegyzes": "Az R² autokorrelált órás soron számolt — MÁSODLAGOS; az elsődleges a meredekség és az irány (spec 4.1). Az r2_masodlagos_autokorrelacio ezt jelzi. A se_meredekseg (OLS standard hiba) UGYANEZEN autokorreláció miatt szintén MÁSODLAGOS és torzított (lefelé) — a se_masodlagos_autokorrelacio jelzi; a felület NEM írja ki konfidencia-sávként.",
   "kulcsszavak": {
     "állás": {
-      "racs": "nap",
+      "racs": "het",
       "aktiv": true,
       "domen": "megelhetes",
       "tipus": "szintmero",
@@ -682,251 +682,251 @@
         },
         "1_ev": {
           "ervenyes": true,
-          "meredekseg_nap": -0.006,
-          "se_meredekseg": 0.013,
+          "meredekseg_nap": -0.01,
+          "se_meredekseg": 0.0129,
           "se_masodlagos_autokorrelacio": true,
           "irany": "stagnal",
-          "r2": 0.005,
+          "r2": 0.012,
           "r2_masodlagos_autokorrelacio": true,
-          "ablak_kezdet_utc": "2025-11-23T00:00:00+00:00",
-          "ablak_veg_utc": "2026-11-22T00:00:00+00:00",
+          "ablak_kezdet_utc": "2025-11-30T00:00:00+00:00",
+          "ablak_veg_utc": "2026-11-29T00:00:00+00:00",
           "pontok_hasznalt": 52,
           "pontok_nem_nulla": 52,
           "pontok_kihagyva_reszleges": 1,
           "pontok_hianyzo": 0,
           "illesztes_vonal": [
             {
-              "idopont_utc": "2025-11-23T00:00:00+00:00",
-              "ertek": 80.34978229317852
+              "idopont_utc": "2025-11-30T00:00:00+00:00",
+              "ertek": 81.29753265602322
             },
             {
-              "idopont_utc": "2026-11-15T00:00:00+00:00",
-              "ertek": 78.11175616835995
+              "idopont_utc": "2026-11-22T00:00:00+00:00",
+              "ertek": 77.66400580551525
             }
           ],
-          "mai_ertek": 73,
-          "mai_reziduum": -5.11,
-          "reziduum_szokasos": 5.69,
-          "illeszkedes": "illeszkedik",
+          "mai_ertek": 66,
+          "mai_reziduum": -11.66,
+          "reziduum_szokasos": 5.18,
+          "illeszkedes": "alatta",
           "nemlin": {
             "van_struktura": true,
             "gorbe": [
               {
-                "idopont_utc": "2025-11-23T00:00:00+00:00",
-                "ertek": 66.7
-              },
-              {
                 "idopont_utc": "2025-11-30T00:00:00+00:00",
-                "ertek": 69.1
+                "ertek": 66.1
               },
               {
                 "idopont_utc": "2025-12-07T00:00:00+00:00",
-                "ertek": 71.6
+                "ertek": 69.2
               },
               {
                 "idopont_utc": "2025-12-14T00:00:00+00:00",
-                "ertek": 74.1
+                "ertek": 72.3
               },
               {
                 "idopont_utc": "2025-12-21T00:00:00+00:00",
-                "ertek": 76.6
-              },
-              {
-                "idopont_utc": "2025-12-28T00:00:00+00:00",
-                "ertek": 78.9
-              },
-              {
-                "idopont_utc": "2026-01-04T00:00:00+00:00",
-                "ertek": 81.0
-              },
-              {
-                "idopont_utc": "2026-01-11T00:00:00+00:00",
-                "ertek": 83.3
-              },
-              {
-                "idopont_utc": "2026-01-18T00:00:00+00:00",
-                "ertek": 85.5
-              },
-              {
-                "idopont_utc": "2026-01-25T00:00:00+00:00",
-                "ertek": 87.5
-              },
-              {
-                "idopont_utc": "2026-02-01T00:00:00+00:00",
-                "ertek": 88.8
-              },
-              {
-                "idopont_utc": "2026-02-08T00:00:00+00:00",
-                "ertek": 89.1
-              },
-              {
-                "idopont_utc": "2026-02-15T00:00:00+00:00",
-                "ertek": 87.9
-              },
-              {
-                "idopont_utc": "2026-02-22T00:00:00+00:00",
-                "ertek": 85.8
-              },
-              {
-                "idopont_utc": "2026-03-01T00:00:00+00:00",
-                "ertek": 83.4
-              },
-              {
-                "idopont_utc": "2026-03-08T00:00:00+00:00",
-                "ertek": 81.3
-              },
-              {
-                "idopont_utc": "2026-03-15T00:00:00+00:00",
-                "ertek": 79.5
-              },
-              {
-                "idopont_utc": "2026-03-22T00:00:00+00:00",
-                "ertek": 78.1
-              },
-              {
-                "idopont_utc": "2026-03-29T00:00:00+00:00",
-                "ertek": 77.0
-              },
-              {
-                "idopont_utc": "2026-04-05T00:00:00+00:00",
-                "ertek": 76.1
-              },
-              {
-                "idopont_utc": "2026-04-12T00:00:00+00:00",
                 "ertek": 75.3
               },
               {
-                "idopont_utc": "2026-04-19T00:00:00+00:00",
-                "ertek": 74.8
+                "idopont_utc": "2025-12-28T00:00:00+00:00",
+                "ertek": 78.0
               },
               {
-                "idopont_utc": "2026-04-26T00:00:00+00:00",
-                "ertek": 74.7
-              },
-              {
-                "idopont_utc": "2026-05-03T00:00:00+00:00",
-                "ertek": 75.1
-              },
-              {
-                "idopont_utc": "2026-05-10T00:00:00+00:00",
-                "ertek": 75.9
-              },
-              {
-                "idopont_utc": "2026-05-17T00:00:00+00:00",
-                "ertek": 76.8
-              },
-              {
-                "idopont_utc": "2026-05-24T00:00:00+00:00",
-                "ertek": 77.6
-              },
-              {
-                "idopont_utc": "2026-05-31T00:00:00+00:00",
-                "ertek": 78.2
-              },
-              {
-                "idopont_utc": "2026-06-07T00:00:00+00:00",
-                "ertek": 78.9
-              },
-              {
-                "idopont_utc": "2026-06-14T00:00:00+00:00",
-                "ertek": 79.8
-              },
-              {
-                "idopont_utc": "2026-06-21T00:00:00+00:00",
+                "idopont_utc": "2026-01-04T00:00:00+00:00",
                 "ertek": 80.5
               },
               {
-                "idopont_utc": "2026-06-28T00:00:00+00:00",
-                "ertek": 81.0
+                "idopont_utc": "2026-01-11T00:00:00+00:00",
+                "ertek": 83.0
               },
               {
-                "idopont_utc": "2026-07-05T00:00:00+00:00",
-                "ertek": 81.1
+                "idopont_utc": "2026-01-18T00:00:00+00:00",
+                "ertek": 85.8
               },
               {
-                "idopont_utc": "2026-07-12T00:00:00+00:00",
-                "ertek": 80.9
+                "idopont_utc": "2026-01-25T00:00:00+00:00",
+                "ertek": 87.6
               },
               {
-                "idopont_utc": "2026-07-19T00:00:00+00:00",
+                "idopont_utc": "2026-02-01T00:00:00+00:00",
+                "ertek": 88.7
+              },
+              {
+                "idopont_utc": "2026-02-08T00:00:00+00:00",
+                "ertek": 88.7
+              },
+              {
+                "idopont_utc": "2026-02-15T00:00:00+00:00",
+                "ertek": 87.3
+              },
+              {
+                "idopont_utc": "2026-02-22T00:00:00+00:00",
+                "ertek": 85.0
+              },
+              {
+                "idopont_utc": "2026-03-01T00:00:00+00:00",
+                "ertek": 82.7
+              },
+              {
+                "idopont_utc": "2026-03-08T00:00:00+00:00",
                 "ertek": 80.7
               },
               {
-                "idopont_utc": "2026-07-26T00:00:00+00:00",
-                "ertek": 80.7
+                "idopont_utc": "2026-03-15T00:00:00+00:00",
+                "ertek": 79.1
               },
               {
-                "idopont_utc": "2026-08-02T00:00:00+00:00",
-                "ertek": 80.9
+                "idopont_utc": "2026-03-22T00:00:00+00:00",
+                "ertek": 78.0
               },
               {
-                "idopont_utc": "2026-08-09T00:00:00+00:00",
-                "ertek": 81.1
-              },
-              {
-                "idopont_utc": "2026-08-16T00:00:00+00:00",
-                "ertek": 81.3
-              },
-              {
-                "idopont_utc": "2026-08-23T00:00:00+00:00",
-                "ertek": 81.3
-              },
-              {
-                "idopont_utc": "2026-08-30T00:00:00+00:00",
-                "ertek": 81.2
-              },
-              {
-                "idopont_utc": "2026-09-06T00:00:00+00:00",
-                "ertek": 81.0
-              },
-              {
-                "idopont_utc": "2026-09-13T00:00:00+00:00",
-                "ertek": 80.7
-              },
-              {
-                "idopont_utc": "2026-09-20T00:00:00+00:00",
-                "ertek": 80.3
-              },
-              {
-                "idopont_utc": "2026-09-27T00:00:00+00:00",
-                "ertek": 79.5
-              },
-              {
-                "idopont_utc": "2026-10-04T00:00:00+00:00",
-                "ertek": 78.3
-              },
-              {
-                "idopont_utc": "2026-10-11T00:00:00+00:00",
+                "idopont_utc": "2026-03-29T00:00:00+00:00",
                 "ertek": 77.1
               },
               {
-                "idopont_utc": "2026-10-18T00:00:00+00:00",
+                "idopont_utc": "2026-04-05T00:00:00+00:00",
+                "ertek": 76.6
+              },
+              {
+                "idopont_utc": "2026-04-12T00:00:00+00:00",
+                "ertek": 76.1
+              },
+              {
+                "idopont_utc": "2026-04-19T00:00:00+00:00",
                 "ertek": 75.9
               },
               {
+                "idopont_utc": "2026-04-26T00:00:00+00:00",
+                "ertek": 76.0
+              },
+              {
+                "idopont_utc": "2026-05-03T00:00:00+00:00",
+                "ertek": 76.4
+              },
+              {
+                "idopont_utc": "2026-05-10T00:00:00+00:00",
+                "ertek": 77.1
+              },
+              {
+                "idopont_utc": "2026-05-17T00:00:00+00:00",
+                "ertek": 78.0
+              },
+              {
+                "idopont_utc": "2026-05-24T00:00:00+00:00",
+                "ertek": 79.0
+              },
+              {
+                "idopont_utc": "2026-05-31T00:00:00+00:00",
+                "ertek": 79.7
+              },
+              {
+                "idopont_utc": "2026-06-07T00:00:00+00:00",
+                "ertek": 80.3
+              },
+              {
+                "idopont_utc": "2026-06-14T00:00:00+00:00",
+                "ertek": 80.9
+              },
+              {
+                "idopont_utc": "2026-06-21T00:00:00+00:00",
+                "ertek": 81.4
+              },
+              {
+                "idopont_utc": "2026-06-28T00:00:00+00:00",
+                "ertek": 81.9
+              },
+              {
+                "idopont_utc": "2026-07-05T00:00:00+00:00",
+                "ertek": 82.1
+              },
+              {
+                "idopont_utc": "2026-07-12T00:00:00+00:00",
+                "ertek": 82.1
+              },
+              {
+                "idopont_utc": "2026-07-19T00:00:00+00:00",
+                "ertek": 82.0
+              },
+              {
+                "idopont_utc": "2026-07-26T00:00:00+00:00",
+                "ertek": 81.9
+              },
+              {
+                "idopont_utc": "2026-08-02T00:00:00+00:00",
+                "ertek": 81.9
+              },
+              {
+                "idopont_utc": "2026-08-09T00:00:00+00:00",
+                "ertek": 81.8
+              },
+              {
+                "idopont_utc": "2026-08-16T00:00:00+00:00",
+                "ertek": 81.8
+              },
+              {
+                "idopont_utc": "2026-08-23T00:00:00+00:00",
+                "ertek": 81.7
+              },
+              {
+                "idopont_utc": "2026-08-30T00:00:00+00:00",
+                "ertek": 81.7
+              },
+              {
+                "idopont_utc": "2026-09-06T00:00:00+00:00",
+                "ertek": 81.6
+              },
+              {
+                "idopont_utc": "2026-09-13T00:00:00+00:00",
+                "ertek": 81.3
+              },
+              {
+                "idopont_utc": "2026-09-20T00:00:00+00:00",
+                "ertek": 80.9
+              },
+              {
+                "idopont_utc": "2026-09-27T00:00:00+00:00",
+                "ertek": 80.0
+              },
+              {
+                "idopont_utc": "2026-10-04T00:00:00+00:00",
+                "ertek": 78.8
+              },
+              {
+                "idopont_utc": "2026-10-11T00:00:00+00:00",
+                "ertek": 77.3
+              },
+              {
+                "idopont_utc": "2026-10-18T00:00:00+00:00",
+                "ertek": 75.7
+              },
+              {
                 "idopont_utc": "2026-10-25T00:00:00+00:00",
-                "ertek": 74.7
+                "ertek": 74.2
               },
               {
                 "idopont_utc": "2026-11-01T00:00:00+00:00",
-                "ertek": 73.4
+                "ertek": 72.6
               },
               {
                 "idopont_utc": "2026-11-08T00:00:00+00:00",
-                "ertek": 72.1
+                "ertek": 71.1
               },
               {
                 "idopont_utc": "2026-11-15T00:00:00+00:00",
-                "ertek": 70.8
+                "ertek": 69.5
+              },
+              {
+                "idopont_utc": "2026-11-22T00:00:00+00:00",
+                "ertek": 67.9
               }
             ],
-            "cv_r2": 0.151,
+            "cv_r2": 0.194,
             "lin_cv_r2": -0.052,
             "span": 0.3,
             "eff_df": 6.4,
             "irany": "novekszik",
-            "fordulopontok": 5,
-            "rezidualis_szoras": 7.9
+            "fordulopontok": 3,
+            "rezidualis_szoras": 7.5
           },
           "racs": "het"
         }
@@ -935,650 +935,646 @@
         "1_nap": {
           "pont": [
             {
-              "idopont_utc": "2026-11-22T00:00:00+00:00",
-              "ertek": 72.5
+              "idopont_utc": "2026-11-29T00:00:00+00:00",
+              "ertek": 69.2
             }
           ],
           "also": [
             {
-              "idopont_utc": "2026-11-22T00:00:00+00:00",
-              "ertek": 62.2
+              "idopont_utc": "2026-11-29T00:00:00+00:00",
+              "ertek": 59.9
             }
           ],
           "felso": [
             {
-              "idopont_utc": "2026-11-22T00:00:00+00:00",
-              "ertek": 82.7
+              "idopont_utc": "2026-11-29T00:00:00+00:00",
+              "ertek": 78.4
             }
           ],
-          "rmse_veg": 8.0,
+          "rmse_veg": 7.2,
           "modszer": "damped-LOESS",
-          "megbizhatosag": 0.84,
+          "megbizhatosag": 0.86,
           "figyelmeztetes": false
         },
         "1_het": {
           "pont": [
             {
-              "idopont_utc": "2026-11-22T00:00:00+00:00",
-              "ertek": 72.5
+              "idopont_utc": "2026-11-29T00:00:00+00:00",
+              "ertek": 69.2
             }
           ],
           "also": [
             {
-              "idopont_utc": "2026-11-22T00:00:00+00:00",
-              "ertek": 62.2
+              "idopont_utc": "2026-11-29T00:00:00+00:00",
+              "ertek": 59.9
             }
           ],
           "felso": [
             {
-              "idopont_utc": "2026-11-22T00:00:00+00:00",
-              "ertek": 82.7
+              "idopont_utc": "2026-11-29T00:00:00+00:00",
+              "ertek": 78.4
             }
           ],
-          "rmse_veg": 8.0,
+          "rmse_veg": 7.2,
           "modszer": "damped-LOESS",
-          "megbizhatosag": 0.84,
+          "megbizhatosag": 0.86,
           "figyelmeztetes": false
         },
         "1_ho": {
           "pont": [
             {
-              "idopont_utc": "2026-11-22T00:00:00+00:00",
-              "ertek": 72.5
-            },
-            {
               "idopont_utc": "2026-11-29T00:00:00+00:00",
-              "ertek": 72.3
+              "ertek": 69.2
             },
             {
               "idopont_utc": "2026-12-06T00:00:00+00:00",
-              "ertek": 72.1
+              "ertek": 68.8
             },
             {
               "idopont_utc": "2026-12-13T00:00:00+00:00",
-              "ertek": 71.9
+              "ertek": 68.4
+            },
+            {
+              "idopont_utc": "2026-12-20T00:00:00+00:00",
+              "ertek": 68.1
             }
           ],
           "also": [
             {
-              "idopont_utc": "2026-11-22T00:00:00+00:00",
-              "ertek": 62.2
-            },
-            {
               "idopont_utc": "2026-11-29T00:00:00+00:00",
-              "ertek": 60.9
+              "ertek": 59.9
             },
             {
               "idopont_utc": "2026-12-06T00:00:00+00:00",
-              "ertek": 60.7
+              "ertek": 59.3
             },
             {
               "idopont_utc": "2026-12-13T00:00:00+00:00",
-              "ertek": 60.6
+              "ertek": 58.2
+            },
+            {
+              "idopont_utc": "2026-12-20T00:00:00+00:00",
+              "ertek": 57.7
             }
           ],
           "felso": [
             {
-              "idopont_utc": "2026-11-22T00:00:00+00:00",
-              "ertek": 82.7
-            },
-            {
               "idopont_utc": "2026-11-29T00:00:00+00:00",
-              "ertek": 83.6
+              "ertek": 78.4
             },
             {
               "idopont_utc": "2026-12-06T00:00:00+00:00",
-              "ertek": 83.4
+              "ertek": 78.2
             },
             {
               "idopont_utc": "2026-12-13T00:00:00+00:00",
-              "ertek": 83.3
+              "ertek": 78.7
+            },
+            {
+              "idopont_utc": "2026-12-20T00:00:00+00:00",
+              "ertek": 78.6
             }
           ],
-          "rmse_veg": 8.9,
+          "rmse_veg": 8.2,
           "modszer": "damped-LOESS",
-          "megbizhatosag": 0.82,
+          "megbizhatosag": 0.84,
           "figyelmeztetes": false
         },
         "3_ho": {
           "pont": [
             {
-              "idopont_utc": "2026-11-22T00:00:00+00:00",
-              "ertek": 72.5
-            },
-            {
               "idopont_utc": "2026-11-29T00:00:00+00:00",
-              "ertek": 72.3
+              "ertek": 69.2
             },
             {
               "idopont_utc": "2026-12-06T00:00:00+00:00",
-              "ertek": 72.1
+              "ertek": 68.8
             },
             {
               "idopont_utc": "2026-12-13T00:00:00+00:00",
-              "ertek": 71.9
+              "ertek": 68.4
             },
             {
               "idopont_utc": "2026-12-20T00:00:00+00:00",
-              "ertek": 71.7
+              "ertek": 68.1
             },
             {
               "idopont_utc": "2026-12-27T00:00:00+00:00",
-              "ertek": 71.6
+              "ertek": 67.8
             },
             {
               "idopont_utc": "2027-01-03T00:00:00+00:00",
-              "ertek": 71.4
+              "ertek": 67.5
             },
             {
               "idopont_utc": "2027-01-10T00:00:00+00:00",
-              "ertek": 71.3
+              "ertek": 67.2
             },
             {
               "idopont_utc": "2027-01-17T00:00:00+00:00",
-              "ertek": 71.2
+              "ertek": 67.0
             },
             {
               "idopont_utc": "2027-01-24T00:00:00+00:00",
-              "ertek": 71.0
+              "ertek": 66.7
             },
             {
               "idopont_utc": "2027-01-31T00:00:00+00:00",
-              "ertek": 70.9
+              "ertek": 66.5
             },
             {
               "idopont_utc": "2027-02-07T00:00:00+00:00",
-              "ertek": 70.8
+              "ertek": 66.2
             },
             {
               "idopont_utc": "2027-02-14T00:00:00+00:00",
-              "ertek": 70.7
+              "ertek": 66.0
+            },
+            {
+              "idopont_utc": "2027-02-21T00:00:00+00:00",
+              "ertek": 65.8
             }
           ],
           "also": [
             {
-              "idopont_utc": "2026-11-22T00:00:00+00:00",
-              "ertek": 62.2
-            },
-            {
               "idopont_utc": "2026-11-29T00:00:00+00:00",
-              "ertek": 60.9
+              "ertek": 59.9
             },
             {
               "idopont_utc": "2026-12-06T00:00:00+00:00",
-              "ertek": 60.7
+              "ertek": 59.3
             },
             {
               "idopont_utc": "2026-12-13T00:00:00+00:00",
-              "ertek": 60.6
+              "ertek": 58.2
             },
             {
               "idopont_utc": "2026-12-20T00:00:00+00:00",
-              "ertek": 59.8
-            },
-            {
-              "idopont_utc": "2026-12-27T00:00:00+00:00",
-              "ertek": 58.7
-            },
-            {
-              "idopont_utc": "2027-01-03T00:00:00+00:00",
-              "ertek": 58.0
-            },
-            {
-              "idopont_utc": "2027-01-10T00:00:00+00:00",
-              "ertek": 57.8
-            },
-            {
-              "idopont_utc": "2027-01-17T00:00:00+00:00",
               "ertek": 57.7
             },
             {
+              "idopont_utc": "2026-12-27T00:00:00+00:00",
+              "ertek": 56.4
+            },
+            {
+              "idopont_utc": "2027-01-03T00:00:00+00:00",
+              "ertek": 54.0
+            },
+            {
+              "idopont_utc": "2027-01-10T00:00:00+00:00",
+              "ertek": 52.5
+            },
+            {
+              "idopont_utc": "2027-01-17T00:00:00+00:00",
+              "ertek": 51.4
+            },
+            {
               "idopont_utc": "2027-01-24T00:00:00+00:00",
-              "ertek": 56.1
+              "ertek": 50.4
             },
             {
               "idopont_utc": "2027-01-31T00:00:00+00:00",
-              "ertek": 55.2
+              "ertek": 48.7
             },
             {
               "idopont_utc": "2027-02-07T00:00:00+00:00",
-              "ertek": 55.1
+              "ertek": 48.5
             },
             {
               "idopont_utc": "2027-02-14T00:00:00+00:00",
-              "ertek": 55.0
+              "ertek": 48.3
+            },
+            {
+              "idopont_utc": "2027-02-21T00:00:00+00:00",
+              "ertek": 48.1
             }
           ],
           "felso": [
             {
-              "idopont_utc": "2026-11-22T00:00:00+00:00",
-              "ertek": 82.7
-            },
-            {
               "idopont_utc": "2026-11-29T00:00:00+00:00",
-              "ertek": 83.6
+              "ertek": 78.4
             },
             {
               "idopont_utc": "2026-12-06T00:00:00+00:00",
-              "ertek": 83.4
+              "ertek": 78.2
             },
             {
               "idopont_utc": "2026-12-13T00:00:00+00:00",
-              "ertek": 83.3
+              "ertek": 78.7
             },
             {
               "idopont_utc": "2026-12-20T00:00:00+00:00",
-              "ertek": 83.7
+              "ertek": 78.6
             },
             {
               "idopont_utc": "2026-12-27T00:00:00+00:00",
-              "ertek": 84.5
+              "ertek": 79.3
             },
             {
               "idopont_utc": "2027-01-03T00:00:00+00:00",
-              "ertek": 84.9
+              "ertek": 81.0
             },
             {
               "idopont_utc": "2027-01-10T00:00:00+00:00",
-              "ertek": 84.8
+              "ertek": 82.0
             },
             {
               "idopont_utc": "2027-01-17T00:00:00+00:00",
-              "ertek": 84.7
+              "ertek": 82.6
             },
             {
               "idopont_utc": "2027-01-24T00:00:00+00:00",
-              "ertek": 86.0
+              "ertek": 83.0
             },
             {
               "idopont_utc": "2027-01-31T00:00:00+00:00",
-              "ertek": 86.6
+              "ertek": 84.2
             },
             {
               "idopont_utc": "2027-02-07T00:00:00+00:00",
-              "ertek": 86.5
+              "ertek": 84.0
             },
             {
               "idopont_utc": "2027-02-14T00:00:00+00:00",
-              "ertek": 86.4
+              "ertek": 83.8
+            },
+            {
+              "idopont_utc": "2027-02-21T00:00:00+00:00",
+              "ertek": 83.5
             }
           ],
-          "rmse_veg": 12.3,
+          "rmse_veg": 13.9,
           "modszer": "damped-LOESS",
-          "megbizhatosag": 0.75,
+          "megbizhatosag": 0.72,
           "figyelmeztetes": true
         },
         "1_ev": {
           "pont": [
             {
-              "idopont_utc": "2026-11-22T00:00:00+00:00",
-              "ertek": 72.5
-            },
-            {
               "idopont_utc": "2026-11-29T00:00:00+00:00",
-              "ertek": 72.3
+              "ertek": 69.2
             },
             {
               "idopont_utc": "2026-12-06T00:00:00+00:00",
-              "ertek": 72.1
+              "ertek": 68.8
             },
             {
               "idopont_utc": "2026-12-13T00:00:00+00:00",
-              "ertek": 71.9
+              "ertek": 68.4
             },
             {
               "idopont_utc": "2026-12-20T00:00:00+00:00",
-              "ertek": 71.7
+              "ertek": 68.1
             },
             {
               "idopont_utc": "2026-12-27T00:00:00+00:00",
-              "ertek": 71.6
+              "ertek": 67.8
             },
             {
               "idopont_utc": "2027-01-03T00:00:00+00:00",
-              "ertek": 71.4
+              "ertek": 67.5
             },
             {
               "idopont_utc": "2027-01-10T00:00:00+00:00",
-              "ertek": 71.3
+              "ertek": 67.2
             },
             {
               "idopont_utc": "2027-01-17T00:00:00+00:00",
-              "ertek": 71.2
+              "ertek": 67.0
             },
             {
               "idopont_utc": "2027-01-24T00:00:00+00:00",
-              "ertek": 71.0
+              "ertek": 66.7
             },
             {
               "idopont_utc": "2027-01-31T00:00:00+00:00",
-              "ertek": 70.9
+              "ertek": 66.5
             },
             {
               "idopont_utc": "2027-02-07T00:00:00+00:00",
-              "ertek": 70.8
+              "ertek": 66.2
             },
             {
               "idopont_utc": "2027-02-14T00:00:00+00:00",
-              "ertek": 70.7
+              "ertek": 66.0
             },
             {
               "idopont_utc": "2027-02-21T00:00:00+00:00",
-              "ertek": 70.6
+              "ertek": 65.8
             },
             {
               "idopont_utc": "2027-02-28T00:00:00+00:00",
-              "ertek": 70.5
+              "ertek": 65.6
             },
             {
               "idopont_utc": "2027-03-07T00:00:00+00:00",
-              "ertek": 70.4
+              "ertek": 65.4
             },
             {
               "idopont_utc": "2027-03-14T00:00:00+00:00",
-              "ertek": 70.3
+              "ertek": 65.3
             },
             {
               "idopont_utc": "2027-03-21T00:00:00+00:00",
-              "ertek": 70.2
+              "ertek": 65.1
             },
             {
               "idopont_utc": "2027-03-28T00:00:00+00:00",
-              "ertek": 70.2
+              "ertek": 64.9
             },
             {
               "idopont_utc": "2027-04-04T00:00:00+00:00",
-              "ertek": 70.1
+              "ertek": 64.8
             },
             {
               "idopont_utc": "2027-04-11T00:00:00+00:00",
-              "ertek": 70.0
+              "ertek": 64.6
             },
             {
               "idopont_utc": "2027-04-18T00:00:00+00:00",
-              "ertek": 69.9
+              "ertek": 64.5
             },
             {
               "idopont_utc": "2027-04-25T00:00:00+00:00",
-              "ertek": 69.9
+              "ertek": 64.4
             },
             {
               "idopont_utc": "2027-05-02T00:00:00+00:00",
-              "ertek": 69.8
+              "ertek": 64.2
             },
             {
               "idopont_utc": "2027-05-09T00:00:00+00:00",
-              "ertek": 69.7
+              "ertek": 64.1
             },
             {
               "idopont_utc": "2027-05-16T00:00:00+00:00",
-              "ertek": 69.7
+              "ertek": 64.0
             },
             {
               "idopont_utc": "2027-05-23T00:00:00+00:00",
-              "ertek": 69.6
+              "ertek": 63.9
             },
             {
               "idopont_utc": "2027-05-30T00:00:00+00:00",
-              "ertek": 69.6
+              "ertek": 63.8
             },
             {
               "idopont_utc": "2027-06-06T00:00:00+00:00",
-              "ertek": 69.5
+              "ertek": 63.7
             },
             {
               "idopont_utc": "2027-06-13T00:00:00+00:00",
-              "ertek": 69.5
+              "ertek": 63.6
             },
             {
               "idopont_utc": "2027-06-20T00:00:00+00:00",
-              "ertek": 69.5
+              "ertek": 63.5
             },
             {
               "idopont_utc": "2027-06-27T00:00:00+00:00",
-              "ertek": 69.4
+              "ertek": 63.4
             },
             {
               "idopont_utc": "2027-07-04T00:00:00+00:00",
-              "ertek": 69.4
+              "ertek": 63.4
             },
             {
               "idopont_utc": "2027-07-11T00:00:00+00:00",
-              "ertek": 69.3
+              "ertek": 63.3
             },
             {
               "idopont_utc": "2027-07-18T00:00:00+00:00",
-              "ertek": 69.3
+              "ertek": 63.2
             },
             {
               "idopont_utc": "2027-07-25T00:00:00+00:00",
-              "ertek": 69.3
+              "ertek": 63.2
             },
             {
               "idopont_utc": "2027-08-01T00:00:00+00:00",
-              "ertek": 69.2
+              "ertek": 63.1
             },
             {
               "idopont_utc": "2027-08-08T00:00:00+00:00",
-              "ertek": 69.2
+              "ertek": 63.0
             },
             {
               "idopont_utc": "2027-08-15T00:00:00+00:00",
-              "ertek": 69.2
+              "ertek": 63.0
             },
             {
               "idopont_utc": "2027-08-22T00:00:00+00:00",
-              "ertek": 69.2
+              "ertek": 62.9
             },
             {
               "idopont_utc": "2027-08-29T00:00:00+00:00",
-              "ertek": 69.1
+              "ertek": 62.9
             },
             {
               "idopont_utc": "2027-09-05T00:00:00+00:00",
-              "ertek": 69.1
+              "ertek": 62.8
             },
             {
               "idopont_utc": "2027-09-12T00:00:00+00:00",
-              "ertek": 69.1
+              "ertek": 62.8
             },
             {
               "idopont_utc": "2027-09-19T00:00:00+00:00",
-              "ertek": 69.1
+              "ertek": 62.7
             },
             {
               "idopont_utc": "2027-09-26T00:00:00+00:00",
-              "ertek": 69.0
+              "ertek": 62.7
             },
             {
               "idopont_utc": "2027-10-03T00:00:00+00:00",
-              "ertek": 69.0
+              "ertek": 62.6
             },
             {
               "idopont_utc": "2027-10-10T00:00:00+00:00",
-              "ertek": 69.0
+              "ertek": 62.6
             },
             {
               "idopont_utc": "2027-10-17T00:00:00+00:00",
-              "ertek": 69.0
+              "ertek": 62.6
             },
             {
               "idopont_utc": "2027-10-24T00:00:00+00:00",
-              "ertek": 69.0
+              "ertek": 62.5
             },
             {
               "idopont_utc": "2027-10-31T00:00:00+00:00",
-              "ertek": 68.9
+              "ertek": 62.5
             },
             {
               "idopont_utc": "2027-11-07T00:00:00+00:00",
-              "ertek": 68.9
+              "ertek": 62.5
             },
             {
               "idopont_utc": "2027-11-14T00:00:00+00:00",
-              "ertek": 68.9
+              "ertek": 62.4
+            },
+            {
+              "idopont_utc": "2027-11-21T00:00:00+00:00",
+              "ertek": 62.4
             }
           ],
           "also": [
             {
-              "idopont_utc": "2026-11-22T00:00:00+00:00",
-              "ertek": 62.2
-            },
-            {
               "idopont_utc": "2026-11-29T00:00:00+00:00",
-              "ertek": 60.9
+              "ertek": 59.9
             },
             {
               "idopont_utc": "2026-12-06T00:00:00+00:00",
-              "ertek": 60.7
+              "ertek": 59.3
             },
             {
               "idopont_utc": "2026-12-13T00:00:00+00:00",
-              "ertek": 60.6
+              "ertek": 58.2
             },
             {
               "idopont_utc": "2026-12-20T00:00:00+00:00",
-              "ertek": 59.8
-            },
-            {
-              "idopont_utc": "2026-12-27T00:00:00+00:00",
-              "ertek": 58.7
-            },
-            {
-              "idopont_utc": "2027-01-03T00:00:00+00:00",
-              "ertek": 58.0
-            },
-            {
-              "idopont_utc": "2027-01-10T00:00:00+00:00",
-              "ertek": 57.8
-            },
-            {
-              "idopont_utc": "2027-01-17T00:00:00+00:00",
               "ertek": 57.7
             },
             {
+              "idopont_utc": "2026-12-27T00:00:00+00:00",
+              "ertek": 56.4
+            },
+            {
+              "idopont_utc": "2027-01-03T00:00:00+00:00",
+              "ertek": 54.0
+            },
+            {
+              "idopont_utc": "2027-01-10T00:00:00+00:00",
+              "ertek": 52.5
+            },
+            {
+              "idopont_utc": "2027-01-17T00:00:00+00:00",
+              "ertek": 51.4
+            },
+            {
               "idopont_utc": "2027-01-24T00:00:00+00:00",
-              "ertek": 56.1
-            },
-            {
-              "idopont_utc": "2027-01-31T00:00:00+00:00",
-              "ertek": 55.2
-            },
-            {
-              "idopont_utc": "2027-02-07T00:00:00+00:00",
-              "ertek": 55.1
-            },
-            {
-              "idopont_utc": "2027-02-14T00:00:00+00:00",
-              "ertek": 55.0
-            },
-            {
-              "idopont_utc": "2027-02-21T00:00:00+00:00",
-              "ertek": 52.1
-            },
-            {
-              "idopont_utc": "2027-02-28T00:00:00+00:00",
               "ertek": 50.4
             },
             {
+              "idopont_utc": "2027-01-31T00:00:00+00:00",
+              "ertek": 48.7
+            },
+            {
+              "idopont_utc": "2027-02-07T00:00:00+00:00",
+              "ertek": 48.5
+            },
+            {
+              "idopont_utc": "2027-02-14T00:00:00+00:00",
+              "ertek": 48.3
+            },
+            {
+              "idopont_utc": "2027-02-21T00:00:00+00:00",
+              "ertek": 48.1
+            },
+            {
+              "idopont_utc": "2027-02-28T00:00:00+00:00",
+              "ertek": 47.6
+            },
+            {
               "idopont_utc": "2027-03-07T00:00:00+00:00",
-              "ertek": 27.1
+              "ertek": 40.5
             },
             {
               "idopont_utc": "2027-03-14T00:00:00+00:00",
-              "ertek": 25.7
+              "ertek": 23.3
             },
             {
               "idopont_utc": "2027-03-21T00:00:00+00:00",
-              "ertek": 24.3
+              "ertek": 21.8
             },
             {
               "idopont_utc": "2027-03-28T00:00:00+00:00",
-              "ertek": 23.0
-            },
-            {
-              "idopont_utc": "2027-04-04T00:00:00+00:00",
-              "ertek": 21.7
-            },
-            {
-              "idopont_utc": "2027-04-11T00:00:00+00:00",
               "ertek": 20.4
             },
             {
+              "idopont_utc": "2027-04-04T00:00:00+00:00",
+              "ertek": 19.1
+            },
+            {
+              "idopont_utc": "2027-04-11T00:00:00+00:00",
+              "ertek": 17.7
+            },
+            {
               "idopont_utc": "2027-04-18T00:00:00+00:00",
-              "ertek": 19.2
+              "ertek": 16.4
             },
             {
               "idopont_utc": "2027-04-25T00:00:00+00:00",
-              "ertek": 17.9
+              "ertek": 15.2
             },
             {
               "idopont_utc": "2027-05-02T00:00:00+00:00",
-              "ertek": 16.8
+              "ertek": 13.9
             },
             {
               "idopont_utc": "2027-05-09T00:00:00+00:00",
-              "ertek": 15.6
+              "ertek": 12.7
             },
             {
               "idopont_utc": "2027-05-16T00:00:00+00:00",
-              "ertek": 14.5
+              "ertek": 11.6
             },
             {
               "idopont_utc": "2027-05-23T00:00:00+00:00",
-              "ertek": 13.4
+              "ertek": 10.4
             },
             {
               "idopont_utc": "2027-05-30T00:00:00+00:00",
-              "ertek": 12.3
+              "ertek": 9.3
             },
             {
               "idopont_utc": "2027-06-06T00:00:00+00:00",
-              "ertek": 11.2
-            },
-            {
-              "idopont_utc": "2027-06-13T00:00:00+00:00",
-              "ertek": 10.2
-            },
-            {
-              "idopont_utc": "2027-06-20T00:00:00+00:00",
-              "ertek": 9.2
-            },
-            {
-              "idopont_utc": "2027-06-27T00:00:00+00:00",
               "ertek": 8.2
             },
             {
+              "idopont_utc": "2027-06-13T00:00:00+00:00",
+              "ertek": 7.1
+            },
+            {
+              "idopont_utc": "2027-06-20T00:00:00+00:00",
+              "ertek": 6.1
+            },
+            {
+              "idopont_utc": "2027-06-27T00:00:00+00:00",
+              "ertek": 5.0
+            },
+            {
               "idopont_utc": "2027-07-04T00:00:00+00:00",
-              "ertek": 7.2
+              "ertek": 4.0
             },
             {
               "idopont_utc": "2027-07-11T00:00:00+00:00",
-              "ertek": 6.2
+              "ertek": 3.0
             },
             {
               "idopont_utc": "2027-07-18T00:00:00+00:00",
-              "ertek": 5.3
+              "ertek": 2.1
             },
             {
               "idopont_utc": "2027-07-25T00:00:00+00:00",
-              "ertek": 4.3
+              "ertek": 1.1
             },
             {
               "idopont_utc": "2027-08-01T00:00:00+00:00",
-              "ertek": 3.4
+              "ertek": 0.2
             },
             {
               "idopont_utc": "2027-08-08T00:00:00+00:00",
-              "ertek": 2.5
+              "ertek": 0.0
             },
             {
               "idopont_utc": "2027-08-15T00:00:00+00:00",
-              "ertek": 1.6
+              "ertek": 0.0
             },
             {
               "idopont_utc": "2027-08-22T00:00:00+00:00",
-              "ertek": 0.7
+              "ertek": 0.0
             },
             {
               "idopont_utc": "2027-08-29T00:00:00+00:00",
@@ -1626,73 +1622,73 @@
             },
             {
               "idopont_utc": "2027-11-14T00:00:00+00:00",
+              "ertek": 0.0
+            },
+            {
+              "idopont_utc": "2027-11-21T00:00:00+00:00",
               "ertek": 0.0
             }
           ],
           "felso": [
             {
-              "idopont_utc": "2026-11-22T00:00:00+00:00",
-              "ertek": 82.7
-            },
-            {
               "idopont_utc": "2026-11-29T00:00:00+00:00",
-              "ertek": 83.6
+              "ertek": 78.4
             },
             {
               "idopont_utc": "2026-12-06T00:00:00+00:00",
-              "ertek": 83.4
+              "ertek": 78.2
             },
             {
               "idopont_utc": "2026-12-13T00:00:00+00:00",
-              "ertek": 83.3
+              "ertek": 78.7
             },
             {
               "idopont_utc": "2026-12-20T00:00:00+00:00",
-              "ertek": 83.7
+              "ertek": 78.6
             },
             {
               "idopont_utc": "2026-12-27T00:00:00+00:00",
-              "ertek": 84.5
+              "ertek": 79.3
             },
             {
               "idopont_utc": "2027-01-03T00:00:00+00:00",
-              "ertek": 84.9
+              "ertek": 81.0
             },
             {
               "idopont_utc": "2027-01-10T00:00:00+00:00",
-              "ertek": 84.8
+              "ertek": 82.0
             },
             {
               "idopont_utc": "2027-01-17T00:00:00+00:00",
-              "ertek": 84.7
+              "ertek": 82.6
             },
             {
               "idopont_utc": "2027-01-24T00:00:00+00:00",
-              "ertek": 86.0
+              "ertek": 83.0
             },
             {
               "idopont_utc": "2027-01-31T00:00:00+00:00",
-              "ertek": 86.6
+              "ertek": 84.2
             },
             {
               "idopont_utc": "2027-02-07T00:00:00+00:00",
-              "ertek": 86.5
+              "ertek": 84.0
             },
             {
               "idopont_utc": "2027-02-14T00:00:00+00:00",
-              "ertek": 86.4
+              "ertek": 83.8
             },
             {
               "idopont_utc": "2027-02-21T00:00:00+00:00",
-              "ertek": 89.1
+              "ertek": 83.5
             },
             {
               "idopont_utc": "2027-02-28T00:00:00+00:00",
-              "ertek": 90.6
+              "ertek": 83.7
             },
             {
               "idopont_utc": "2027-03-07T00:00:00+00:00",
-              "ertek": 100.0
+              "ertek": 90.4
             },
             {
               "idopont_utc": "2027-03-14T00:00:00+00:00",
@@ -1837,9 +1833,13 @@
             {
               "idopont_utc": "2027-11-14T00:00:00+00:00",
               "ertek": 100.0
+            },
+            {
+              "idopont_utc": "2027-11-21T00:00:00+00:00",
+              "ertek": 100.0
             }
           ],
-          "rmse_veg": 61.0,
+          "rmse_veg": 59.1,
           "modszer": "damped-LOESS",
           "megbizhatosag": 0.0,
           "figyelmeztetes": true
@@ -12840,606 +12840,586 @@
         },
         "2_het": {
           "ervenyes": true,
-          "meredekseg_nap": 0.684,
-          "se_meredekseg": 1.43,
+          "meredekseg_nap": -1.448,
+          "se_meredekseg": 1.4024,
           "se_masodlagos_autokorrelacio": true,
-          "irany": "novekszik",
-          "r2": 0.019,
+          "irany": "csokken",
+          "r2": 0.082,
           "r2_masodlagos_autokorrelacio": true,
-          "ablak_kezdet_utc": "2026-11-12T00:00:00+00:00",
-          "ablak_veg_utc": "2026-11-26T00:00:00+00:00",
+          "ablak_kezdet_utc": "2026-11-17T00:00:00+00:00",
+          "ablak_veg_utc": "2026-12-01T00:00:00+00:00",
           "pontok_hasznalt": 14,
           "pontok_nem_nulla": 14,
           "pontok_kihagyva_reszleges": 1,
           "pontok_hianyzo": 0,
           "illesztes_vonal": [
             {
-              "idopont_utc": "2026-11-12T00:00:00+00:00",
-              "ertek": 42.48571428571429
+              "idopont_utc": "2026-11-17T00:00:00+00:00",
+              "ertek": 56.2
             },
             {
-              "idopont_utc": "2026-11-25T00:00:00+00:00",
-              "ertek": 51.371428571428574
+              "idopont_utc": "2026-11-30T00:00:00+00:00",
+              "ertek": 37.371428571428574
             }
           ],
-          "mai_ertek": 57,
-          "mai_reziduum": 5.63,
-          "reziduum_szokasos": 11.08,
-          "illeszkedes": "illeszkedik",
+          "mai_ertek": 66,
+          "mai_reziduum": 28.63,
+          "reziduum_szokasos": 11.41,
+          "illeszkedes": "felette",
           "nemlin": {
-            "van_struktura": true,
+            "van_struktura": false,
             "gorbe": [
               {
-                "idopont_utc": "2026-11-12T00:00:00+00:00",
-                "ertek": 59.3
-              },
-              {
-                "idopont_utc": "2026-11-13T00:00:00+00:00",
-                "ertek": 40.7
-              },
-              {
-                "idopont_utc": "2026-11-14T00:00:00+00:00",
-                "ertek": 23.9
-              },
-              {
-                "idopont_utc": "2026-11-15T00:00:00+00:00",
-                "ertek": 32.3
-              },
-              {
-                "idopont_utc": "2026-11-16T00:00:00+00:00",
-                "ertek": 53.8
-              },
-              {
                 "idopont_utc": "2026-11-17T00:00:00+00:00",
-                "ertek": 65.0
+                "ertek": 64.7
               },
               {
                 "idopont_utc": "2026-11-18T00:00:00+00:00",
-                "ertek": 60.9
+                "ertek": 61.8
               },
               {
                 "idopont_utc": "2026-11-19T00:00:00+00:00",
-                "ertek": 56.3
+                "ertek": 58.4
               },
               {
                 "idopont_utc": "2026-11-20T00:00:00+00:00",
-                "ertek": 41.4
+                "ertek": 42.4
               },
               {
                 "idopont_utc": "2026-11-21T00:00:00+00:00",
-                "ertek": 26.5
+                "ertek": 27.5
               },
               {
                 "idopont_utc": "2026-11-22T00:00:00+00:00",
-                "ertek": 32.2
+                "ertek": 33.5
               },
               {
                 "idopont_utc": "2026-11-23T00:00:00+00:00",
-                "ertek": 52.0
+                "ertek": 53.7
               },
               {
                 "idopont_utc": "2026-11-24T00:00:00+00:00",
-                "ertek": 57.9
+                "ertek": 63.0
               },
               {
                 "idopont_utc": "2026-11-25T00:00:00+00:00",
-                "ertek": 60.6
+                "ertek": 58.1
+              },
+              {
+                "idopont_utc": "2026-11-26T00:00:00+00:00",
+                "ertek": 51.4
+              },
+              {
+                "idopont_utc": "2026-11-27T00:00:00+00:00",
+                "ertek": 35.7
+              },
+              {
+                "idopont_utc": "2026-11-28T00:00:00+00:00",
+                "ertek": 21.9
+              },
+              {
+                "idopont_utc": "2026-11-29T00:00:00+00:00",
+                "ertek": 36.0
+              },
+              {
+                "idopont_utc": "2026-11-30T00:00:00+00:00",
+                "ertek": 54.4
               }
             ],
-            "cv_r2": 0.303,
-            "lin_cv_r2": -0.351,
+            "cv_r2": -0.09,
+            "lin_cv_r2": -0.315,
             "span": 0.3,
             "eff_df": 6.5,
-            "irany": "novekszik",
+            "irany": "csokken",
             "fordulopontok": 3,
-            "rezidualis_szoras": 9.4
+            "rezidualis_szoras": 9.6
           },
           "racs": "nap"
         },
         "1_ho": {
           "ervenyes": true,
-          "meredekseg_nap": -0.233,
-          "se_meredekseg": 0.4683,
+          "meredekseg_nap": -0.425,
+          "se_meredekseg": 0.4927,
           "se_masodlagos_autokorrelacio": true,
-          "irany": "stagnal",
-          "r2": 0.009,
+          "irany": "csokken",
+          "r2": 0.026,
           "r2_masodlagos_autokorrelacio": true,
-          "ablak_kezdet_utc": "2026-10-27T00:00:00+00:00",
-          "ablak_veg_utc": "2026-11-26T00:00:00+00:00",
+          "ablak_kezdet_utc": "2026-11-01T00:00:00+00:00",
+          "ablak_veg_utc": "2026-12-01T00:00:00+00:00",
           "pontok_hasznalt": 30,
-          "pontok_nem_nulla": 30,
+          "pontok_nem_nulla": 29,
           "pontok_kihagyva_reszleges": 1,
           "pontok_hianyzo": 0,
           "illesztes_vonal": [
             {
-              "idopont_utc": "2026-10-27T00:00:00+00:00",
-              "ertek": 52.817204301075265
+              "idopont_utc": "2026-11-01T00:00:00+00:00",
+              "ertek": 54.49462365591398
             },
             {
-              "idopont_utc": "2026-11-25T00:00:00+00:00",
-              "ertek": 46.049462365591395
+              "idopont_utc": "2026-11-30T00:00:00+00:00",
+              "ertek": 42.172043010752695
             }
           ],
-          "mai_ertek": 57,
-          "mai_reziduum": 10.95,
-          "reziduum_szokasos": 12.03,
+          "mai_ertek": 66,
+          "mai_reziduum": 23.83,
+          "reziduum_szokasos": 12.59,
           "illeszkedes": "illeszkedik",
           "nemlin": {
             "van_struktura": false,
             "gorbe": [
               {
-                "idopont_utc": "2026-10-27T00:00:00+00:00",
-                "ertek": 70.0
-              },
-              {
-                "idopont_utc": "2026-10-28T00:00:00+00:00",
-                "ertek": 61.8
-              },
-              {
-                "idopont_utc": "2026-10-29T00:00:00+00:00",
-                "ertek": 54.7
-              },
-              {
-                "idopont_utc": "2026-10-30T00:00:00+00:00",
-                "ertek": 48.8
-              },
-              {
-                "idopont_utc": "2026-10-31T00:00:00+00:00",
-                "ertek": 42.9
-              },
-              {
                 "idopont_utc": "2026-11-01T00:00:00+00:00",
-                "ertek": 45.4
+                "ertek": 55.9
               },
               {
                 "idopont_utc": "2026-11-02T00:00:00+00:00",
-                "ertek": 52.2
+                "ertek": 55.1
               },
               {
                 "idopont_utc": "2026-11-03T00:00:00+00:00",
-                "ertek": 60.0
+                "ertek": 54.3
               },
               {
                 "idopont_utc": "2026-11-04T00:00:00+00:00",
-                "ertek": 61.1
+                "ertek": 53.5
               },
               {
                 "idopont_utc": "2026-11-05T00:00:00+00:00",
-                "ertek": 52.5
+                "ertek": 52.8
               },
               {
                 "idopont_utc": "2026-11-06T00:00:00+00:00",
-                "ertek": 43.6
+                "ertek": 52.2
               },
               {
                 "idopont_utc": "2026-11-07T00:00:00+00:00",
-                "ertek": 40.2
+                "ertek": 51.6
               },
               {
                 "idopont_utc": "2026-11-08T00:00:00+00:00",
-                "ertek": 40.9
+                "ertek": 50.9
               },
               {
                 "idopont_utc": "2026-11-09T00:00:00+00:00",
-                "ertek": 46.0
+                "ertek": 50.0
               },
               {
                 "idopont_utc": "2026-11-10T00:00:00+00:00",
-                "ertek": 53.5
-              },
-              {
-                "idopont_utc": "2026-11-11T00:00:00+00:00",
-                "ertek": 55.7
-              },
-              {
-                "idopont_utc": "2026-11-12T00:00:00+00:00",
                 "ertek": 49.0
               },
               {
+                "idopont_utc": "2026-11-11T00:00:00+00:00",
+                "ertek": 47.8
+              },
+              {
+                "idopont_utc": "2026-11-12T00:00:00+00:00",
+                "ertek": 48.2
+              },
+              {
                 "idopont_utc": "2026-11-13T00:00:00+00:00",
-                "ertek": 41.8
+                "ertek": 48.9
               },
               {
                 "idopont_utc": "2026-11-14T00:00:00+00:00",
-                "ertek": 40.0
+                "ertek": 49.3
               },
               {
                 "idopont_utc": "2026-11-15T00:00:00+00:00",
-                "ertek": 42.0
+                "ertek": 49.2
               },
               {
                 "idopont_utc": "2026-11-16T00:00:00+00:00",
-                "ertek": 47.4
+                "ertek": 48.8
               },
               {
                 "idopont_utc": "2026-11-17T00:00:00+00:00",
-                "ertek": 54.6
+                "ertek": 48.2
               },
               {
                 "idopont_utc": "2026-11-18T00:00:00+00:00",
-                "ertek": 56.8
+                "ertek": 48.0
               },
               {
                 "idopont_utc": "2026-11-19T00:00:00+00:00",
-                "ertek": 50.3
+                "ertek": 48.2
               },
               {
                 "idopont_utc": "2026-11-20T00:00:00+00:00",
-                "ertek": 42.8
-              },
-              {
-                "idopont_utc": "2026-11-21T00:00:00+00:00",
-                "ertek": 40.6
-              },
-              {
-                "idopont_utc": "2026-11-22T00:00:00+00:00",
-                "ertek": 44.7
-              },
-              {
-                "idopont_utc": "2026-11-23T00:00:00+00:00",
                 "ertek": 48.5
               },
               {
+                "idopont_utc": "2026-11-21T00:00:00+00:00",
+                "ertek": 47.6
+              },
+              {
+                "idopont_utc": "2026-11-22T00:00:00+00:00",
+                "ertek": 46.7
+              },
+              {
+                "idopont_utc": "2026-11-23T00:00:00+00:00",
+                "ertek": 45.8
+              },
+              {
                 "idopont_utc": "2026-11-24T00:00:00+00:00",
-                "ertek": 53.5
+                "ertek": 45.0
               },
               {
                 "idopont_utc": "2026-11-25T00:00:00+00:00",
-                "ertek": 59.4
+                "ertek": 44.3
+              },
+              {
+                "idopont_utc": "2026-11-26T00:00:00+00:00",
+                "ertek": 43.5
+              },
+              {
+                "idopont_utc": "2026-11-27T00:00:00+00:00",
+                "ertek": 42.7
+              },
+              {
+                "idopont_utc": "2026-11-28T00:00:00+00:00",
+                "ertek": 41.9
+              },
+              {
+                "idopont_utc": "2026-11-29T00:00:00+00:00",
+                "ertek": 41.0
+              },
+              {
+                "idopont_utc": "2026-11-30T00:00:00+00:00",
+                "ertek": 40.1
               }
             ],
-            "cv_r2": -0.011,
-            "lin_cv_r2": -0.071,
-            "span": 0.3,
-            "eff_df": 7.1,
+            "cv_r2": -0.193,
+            "lin_cv_r2": -0.029,
+            "span": 0.7,
+            "eff_df": 3.3,
             "irany": "csokken",
-            "fordulopontok": 7,
-            "rezidualis_szoras": 16.9
+            "fordulopontok": 4,
+            "rezidualis_szoras": 22.7
           },
           "racs": "nap"
         },
         "3_ho": {
           "ervenyes": true,
-          "meredekseg_nap": -0.151,
-          "se_meredekseg": 0.1043,
+          "meredekseg_nap": -0.172,
+          "se_meredekseg": 0.106,
           "se_masodlagos_autokorrelacio": true,
           "irany": "csokken",
-          "r2": 0.023,
+          "r2": 0.029,
           "r2_masodlagos_autokorrelacio": true,
-          "ablak_kezdet_utc": "2026-08-28T00:00:00+00:00",
-          "ablak_veg_utc": "2026-11-26T00:00:00+00:00",
+          "ablak_kezdet_utc": "2026-09-02T00:00:00+00:00",
+          "ablak_veg_utc": "2026-12-01T00:00:00+00:00",
           "pontok_hasznalt": 90,
-          "pontok_nem_nulla": 88,
+          "pontok_nem_nulla": 86,
           "pontok_kihagyva_reszleges": 1,
           "pontok_hianyzo": 0,
           "illesztes_vonal": [
             {
-              "idopont_utc": "2026-08-28T00:00:00+00:00",
-              "ertek": 61.11868131868132
+              "idopont_utc": "2026-09-02T00:00:00+00:00",
+              "ertek": 61.36288156288156
             },
             {
-              "idopont_utc": "2026-11-25T00:00:00+00:00",
-              "ertek": 47.68131868131868
+              "idopont_utc": "2026-11-30T00:00:00+00:00",
+              "ertek": 46.08156288156288
             }
           ],
-          "mai_ertek": 57,
-          "mai_reziduum": 9.32,
-          "reziduum_szokasos": 13.64,
+          "mai_ertek": 66,
+          "mai_reziduum": 19.92,
+          "reziduum_szokasos": 13.46,
           "illeszkedes": "illeszkedik",
           "nemlin": {
             "van_struktura": false,
             "gorbe": [
               {
-                "idopont_utc": "2026-08-28T00:00:00+00:00",
-                "ertek": 65.7
-              },
-              {
-                "idopont_utc": "2026-08-29T00:00:00+00:00",
-                "ertek": 65.2
-              },
-              {
-                "idopont_utc": "2026-08-30T00:00:00+00:00",
-                "ertek": 64.6
-              },
-              {
-                "idopont_utc": "2026-08-31T00:00:00+00:00",
-                "ertek": 64.0
-              },
-              {
-                "idopont_utc": "2026-09-01T00:00:00+00:00",
-                "ertek": 63.5
-              },
-              {
                 "idopont_utc": "2026-09-02T00:00:00+00:00",
-                "ertek": 62.9
+                "ertek": 64.2
               },
               {
                 "idopont_utc": "2026-09-03T00:00:00+00:00",
-                "ertek": 62.4
+                "ertek": 63.6
               },
               {
                 "idopont_utc": "2026-09-04T00:00:00+00:00",
-                "ertek": 61.9
+                "ertek": 63.0
               },
               {
                 "idopont_utc": "2026-09-05T00:00:00+00:00",
-                "ertek": 61.3
+                "ertek": 62.5
               },
               {
                 "idopont_utc": "2026-09-06T00:00:00+00:00",
-                "ertek": 60.8
+                "ertek": 61.9
               },
               {
                 "idopont_utc": "2026-09-07T00:00:00+00:00",
-                "ertek": 60.4
+                "ertek": 61.4
               },
               {
                 "idopont_utc": "2026-09-08T00:00:00+00:00",
-                "ertek": 59.9
+                "ertek": 60.9
               },
               {
                 "idopont_utc": "2026-09-09T00:00:00+00:00",
-                "ertek": 59.4
+                "ertek": 60.4
               },
               {
                 "idopont_utc": "2026-09-10T00:00:00+00:00",
-                "ertek": 59.0
+                "ertek": 59.9
               },
               {
                 "idopont_utc": "2026-09-11T00:00:00+00:00",
-                "ertek": 58.5
+                "ertek": 59.5
               },
               {
                 "idopont_utc": "2026-09-12T00:00:00+00:00",
-                "ertek": 58.1
+                "ertek": 59.0
               },
               {
                 "idopont_utc": "2026-09-13T00:00:00+00:00",
-                "ertek": 57.7
+                "ertek": 58.6
               },
               {
                 "idopont_utc": "2026-09-14T00:00:00+00:00",
-                "ertek": 57.3
+                "ertek": 58.2
               },
               {
                 "idopont_utc": "2026-09-15T00:00:00+00:00",
-                "ertek": 56.8
+                "ertek": 57.8
               },
               {
                 "idopont_utc": "2026-09-16T00:00:00+00:00",
-                "ertek": 56.4
+                "ertek": 57.4
               },
               {
                 "idopont_utc": "2026-09-17T00:00:00+00:00",
-                "ertek": 55.9
+                "ertek": 57.0
               },
               {
                 "idopont_utc": "2026-09-18T00:00:00+00:00",
-                "ertek": 55.3
+                "ertek": 56.6
               },
               {
                 "idopont_utc": "2026-09-19T00:00:00+00:00",
-                "ertek": 54.6
-              },
-              {
-                "idopont_utc": "2026-09-20T00:00:00+00:00",
-                "ertek": 54.4
-              },
-              {
-                "idopont_utc": "2026-09-21T00:00:00+00:00",
-                "ertek": 54.2
-              },
-              {
-                "idopont_utc": "2026-09-22T00:00:00+00:00",
-                "ertek": 54.1
-              },
-              {
-                "idopont_utc": "2026-09-23T00:00:00+00:00",
-                "ertek": 54.1
-              },
-              {
-                "idopont_utc": "2026-09-24T00:00:00+00:00",
-                "ertek": 54.1
-              },
-              {
-                "idopont_utc": "2026-09-25T00:00:00+00:00",
-                "ertek": 54.1
-              },
-              {
-                "idopont_utc": "2026-09-26T00:00:00+00:00",
-                "ertek": 54.2
-              },
-              {
-                "idopont_utc": "2026-09-27T00:00:00+00:00",
-                "ertek": 54.2
-              },
-              {
-                "idopont_utc": "2026-09-28T00:00:00+00:00",
-                "ertek": 54.3
-              },
-              {
-                "idopont_utc": "2026-09-29T00:00:00+00:00",
-                "ertek": 54.4
-              },
-              {
-                "idopont_utc": "2026-09-30T00:00:00+00:00",
-                "ertek": 54.6
-              },
-              {
-                "idopont_utc": "2026-10-01T00:00:00+00:00",
-                "ertek": 54.7
-              },
-              {
-                "idopont_utc": "2026-10-02T00:00:00+00:00",
-                "ertek": 54.8
-              },
-              {
-                "idopont_utc": "2026-10-03T00:00:00+00:00",
-                "ertek": 55.0
-              },
-              {
-                "idopont_utc": "2026-10-04T00:00:00+00:00",
-                "ertek": 55.2
-              },
-              {
-                "idopont_utc": "2026-10-05T00:00:00+00:00",
-                "ertek": 55.4
-              },
-              {
-                "idopont_utc": "2026-10-06T00:00:00+00:00",
-                "ertek": 55.6
-              },
-              {
-                "idopont_utc": "2026-10-07T00:00:00+00:00",
-                "ertek": 55.8
-              },
-              {
-                "idopont_utc": "2026-10-08T00:00:00+00:00",
-                "ertek": 56.1
-              },
-              {
-                "idopont_utc": "2026-10-09T00:00:00+00:00",
                 "ertek": 56.2
               },
               {
-                "idopont_utc": "2026-10-10T00:00:00+00:00",
-                "ertek": 56.4
-              },
-              {
-                "idopont_utc": "2026-10-11T00:00:00+00:00",
-                "ertek": 56.5
-              },
-              {
-                "idopont_utc": "2026-10-12T00:00:00+00:00",
-                "ertek": 56.5
-              },
-              {
-                "idopont_utc": "2026-10-13T00:00:00+00:00",
-                "ertek": 56.4
-              },
-              {
-                "idopont_utc": "2026-10-14T00:00:00+00:00",
-                "ertek": 56.4
-              },
-              {
-                "idopont_utc": "2026-10-15T00:00:00+00:00",
-                "ertek": 56.3
-              },
-              {
-                "idopont_utc": "2026-10-16T00:00:00+00:00",
-                "ertek": 56.1
-              },
-              {
-                "idopont_utc": "2026-10-17T00:00:00+00:00",
+                "idopont_utc": "2026-09-20T00:00:00+00:00",
                 "ertek": 55.9
               },
               {
-                "idopont_utc": "2026-10-18T00:00:00+00:00",
-                "ertek": 55.7
-              },
-              {
-                "idopont_utc": "2026-10-19T00:00:00+00:00",
+                "idopont_utc": "2026-09-21T00:00:00+00:00",
                 "ertek": 55.5
               },
               {
-                "idopont_utc": "2026-10-20T00:00:00+00:00",
-                "ertek": 55.3
+                "idopont_utc": "2026-09-22T00:00:00+00:00",
+                "ertek": 55.2
               },
               {
-                "idopont_utc": "2026-10-21T00:00:00+00:00",
-                "ertek": 55.0
+                "idopont_utc": "2026-09-23T00:00:00+00:00",
+                "ertek": 54.9
               },
               {
-                "idopont_utc": "2026-10-22T00:00:00+00:00",
+                "idopont_utc": "2026-09-24T00:00:00+00:00",
+                "ertek": 54.7
+              },
+              {
+                "idopont_utc": "2026-09-25T00:00:00+00:00",
                 "ertek": 54.8
               },
               {
+                "idopont_utc": "2026-09-26T00:00:00+00:00",
+                "ertek": 54.8
+              },
+              {
+                "idopont_utc": "2026-09-27T00:00:00+00:00",
+                "ertek": 54.8
+              },
+              {
+                "idopont_utc": "2026-09-28T00:00:00+00:00",
+                "ertek": 54.9
+              },
+              {
+                "idopont_utc": "2026-09-29T00:00:00+00:00",
+                "ertek": 55.0
+              },
+              {
+                "idopont_utc": "2026-09-30T00:00:00+00:00",
+                "ertek": 55.1
+              },
+              {
+                "idopont_utc": "2026-10-01T00:00:00+00:00",
+                "ertek": 55.2
+              },
+              {
+                "idopont_utc": "2026-10-02T00:00:00+00:00",
+                "ertek": 55.3
+              },
+              {
+                "idopont_utc": "2026-10-03T00:00:00+00:00",
+                "ertek": 55.4
+              },
+              {
+                "idopont_utc": "2026-10-04T00:00:00+00:00",
+                "ertek": 55.6
+              },
+              {
+                "idopont_utc": "2026-10-05T00:00:00+00:00",
+                "ertek": 55.8
+              },
+              {
+                "idopont_utc": "2026-10-06T00:00:00+00:00",
+                "ertek": 56.0
+              },
+              {
+                "idopont_utc": "2026-10-07T00:00:00+00:00",
+                "ertek": 56.2
+              },
+              {
+                "idopont_utc": "2026-10-08T00:00:00+00:00",
+                "ertek": 56.4
+              },
+              {
+                "idopont_utc": "2026-10-09T00:00:00+00:00",
+                "ertek": 56.5
+              },
+              {
+                "idopont_utc": "2026-10-10T00:00:00+00:00",
+                "ertek": 56.6
+              },
+              {
+                "idopont_utc": "2026-10-11T00:00:00+00:00",
+                "ertek": 56.7
+              },
+              {
+                "idopont_utc": "2026-10-12T00:00:00+00:00",
+                "ertek": 56.7
+              },
+              {
+                "idopont_utc": "2026-10-13T00:00:00+00:00",
+                "ertek": 56.7
+              },
+              {
+                "idopont_utc": "2026-10-14T00:00:00+00:00",
+                "ertek": 56.6
+              },
+              {
+                "idopont_utc": "2026-10-15T00:00:00+00:00",
+                "ertek": 56.5
+              },
+              {
+                "idopont_utc": "2026-10-16T00:00:00+00:00",
+                "ertek": 56.4
+              },
+              {
+                "idopont_utc": "2026-10-17T00:00:00+00:00",
+                "ertek": 56.2
+              },
+              {
+                "idopont_utc": "2026-10-18T00:00:00+00:00",
+                "ertek": 56.0
+              },
+              {
+                "idopont_utc": "2026-10-19T00:00:00+00:00",
+                "ertek": 55.8
+              },
+              {
+                "idopont_utc": "2026-10-20T00:00:00+00:00",
+                "ertek": 55.6
+              },
+              {
+                "idopont_utc": "2026-10-21T00:00:00+00:00",
+                "ertek": 55.4
+              },
+              {
+                "idopont_utc": "2026-10-22T00:00:00+00:00",
+                "ertek": 55.2
+              },
+              {
                 "idopont_utc": "2026-10-23T00:00:00+00:00",
-                "ertek": 54.5
+                "ertek": 54.9
               },
               {
                 "idopont_utc": "2026-10-24T00:00:00+00:00",
-                "ertek": 54.3
+                "ertek": 54.7
               },
               {
                 "idopont_utc": "2026-10-25T00:00:00+00:00",
-                "ertek": 54.0
+                "ertek": 54.5
               },
               {
                 "idopont_utc": "2026-10-26T00:00:00+00:00",
-                "ertek": 53.8
+                "ertek": 54.3
               },
               {
                 "idopont_utc": "2026-10-27T00:00:00+00:00",
-                "ertek": 53.5
+                "ertek": 54.1
               },
               {
                 "idopont_utc": "2026-10-28T00:00:00+00:00",
-                "ertek": 53.3
+                "ertek": 53.9
               },
               {
                 "idopont_utc": "2026-10-29T00:00:00+00:00",
-                "ertek": 53.1
+                "ertek": 53.7
               },
               {
                 "idopont_utc": "2026-10-30T00:00:00+00:00",
-                "ertek": 52.8
+                "ertek": 53.5
               },
               {
                 "idopont_utc": "2026-10-31T00:00:00+00:00",
-                "ertek": 52.5
+                "ertek": 53.2
               },
               {
                 "idopont_utc": "2026-11-01T00:00:00+00:00",
-                "ertek": 52.2
+                "ertek": 53.0
               },
               {
                 "idopont_utc": "2026-11-02T00:00:00+00:00",
-                "ertek": 51.9
+                "ertek": 52.7
               },
               {
                 "idopont_utc": "2026-11-03T00:00:00+00:00",
-                "ertek": 51.5
+                "ertek": 52.4
               },
               {
                 "idopont_utc": "2026-11-04T00:00:00+00:00",
-                "ertek": 51.2
+                "ertek": 52.1
               },
               {
                 "idopont_utc": "2026-11-05T00:00:00+00:00",
-                "ertek": 50.9
+                "ertek": 51.8
               },
               {
                 "idopont_utc": "2026-11-06T00:00:00+00:00",
-                "ertek": 50.6
+                "ertek": 51.4
               },
               {
                 "idopont_utc": "2026-11-07T00:00:00+00:00",
-                "ertek": 50.3
+                "ertek": 51.0
               },
               {
                 "idopont_utc": "2026-11-08T00:00:00+00:00",
-                "ertek": 50.0
+                "ertek": 50.6
               },
               {
                 "idopont_utc": "2026-11-09T00:00:00+00:00",
-                "ertek": 49.8
+                "ertek": 50.3
               },
               {
                 "idopont_utc": "2026-11-10T00:00:00+00:00",
-                "ertek": 49.5
+                "ertek": 50.0
               },
               {
                 "idopont_utc": "2026-11-11T00:00:00+00:00",
-                "ertek": 49.3
+                "ertek": 49.6
               },
               {
                 "idopont_utc": "2026-11-12T00:00:00+00:00",
-                "ertek": 49.0
+                "ertek": 49.3
               },
               {
                 "idopont_utc": "2026-11-13T00:00:00+00:00",
-                "ertek": 48.8
+                "ertek": 48.9
               },
               {
                 "idopont_utc": "2026-11-14T00:00:00+00:00",
@@ -13447,56 +13427,76 @@
               },
               {
                 "idopont_utc": "2026-11-15T00:00:00+00:00",
-                "ertek": 48.3
-              },
-              {
-                "idopont_utc": "2026-11-16T00:00:00+00:00",
                 "ertek": 48.1
               },
               {
+                "idopont_utc": "2026-11-16T00:00:00+00:00",
+                "ertek": 47.7
+              },
+              {
                 "idopont_utc": "2026-11-17T00:00:00+00:00",
-                "ertek": 47.8
-              },
-              {
-                "idopont_utc": "2026-11-18T00:00:00+00:00",
-                "ertek": 47.6
-              },
-              {
-                "idopont_utc": "2026-11-19T00:00:00+00:00",
                 "ertek": 47.4
               },
               {
-                "idopont_utc": "2026-11-20T00:00:00+00:00",
-                "ertek": 47.2
-              },
-              {
-                "idopont_utc": "2026-11-21T00:00:00+00:00",
+                "idopont_utc": "2026-11-18T00:00:00+00:00",
                 "ertek": 47.0
               },
               {
+                "idopont_utc": "2026-11-19T00:00:00+00:00",
+                "ertek": 46.7
+              },
+              {
+                "idopont_utc": "2026-11-20T00:00:00+00:00",
+                "ertek": 46.3
+              },
+              {
+                "idopont_utc": "2026-11-21T00:00:00+00:00",
+                "ertek": 45.9
+              },
+              {
                 "idopont_utc": "2026-11-22T00:00:00+00:00",
-                "ertek": 46.8
+                "ertek": 45.6
               },
               {
                 "idopont_utc": "2026-11-23T00:00:00+00:00",
-                "ertek": 46.6
+                "ertek": 45.2
               },
               {
                 "idopont_utc": "2026-11-24T00:00:00+00:00",
-                "ertek": 46.4
+                "ertek": 44.9
               },
               {
                 "idopont_utc": "2026-11-25T00:00:00+00:00",
-                "ertek": 46.3
+                "ertek": 44.6
+              },
+              {
+                "idopont_utc": "2026-11-26T00:00:00+00:00",
+                "ertek": 44.2
+              },
+              {
+                "idopont_utc": "2026-11-27T00:00:00+00:00",
+                "ertek": 43.9
+              },
+              {
+                "idopont_utc": "2026-11-28T00:00:00+00:00",
+                "ertek": 43.5
+              },
+              {
+                "idopont_utc": "2026-11-29T00:00:00+00:00",
+                "ertek": 43.2
+              },
+              {
+                "idopont_utc": "2026-11-30T00:00:00+00:00",
+                "ertek": 42.8
               }
             ],
-            "cv_r2": 0.016,
-            "lin_cv_r2": 0.016,
+            "cv_r2": 0.012,
+            "lin_cv_r2": 0.014,
             "span": 0.5,
             "eff_df": 4.3,
             "irany": "csokken",
             "fordulopontok": 2,
-            "rezidualis_szoras": 25.3
+            "rezidualis_szoras": 25.7
           },
           "racs": "nap"
         },
@@ -35035,7 +35035,7 @@
             "span": 0.3,
             "eff_df": 6.5,
             "irany": "csokken",
-            "fordulopontok": 4,
+            "fordulopontok": 6,
             "rezidualis_szoras": 7.3
           },
           "racs": "nap"
